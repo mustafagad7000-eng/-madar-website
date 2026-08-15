@@ -1,0 +1,85 @@
+{
+  "Nav": {
+    "home": "Home",
+    "products": "Products",
+    "maintenance": "Maintenance & Contracts",
+    "about": "About",
+    "contact": "Contact",
+    "callUs": "Call Us",
+    "whatsapp": "WhatsApp"
+  },
+  "Home": {
+    "heroCta": "Browse Products",
+    "heroSecondaryCta": "Maintenance Services",
+    "categoriesTitle": "Browse by Category",
+    "featuredTitle": "Featured Products",
+    "viewAll": "View All",
+    "maintenanceTeaserTitle": "Maintenance Contracts for Your Business",
+    "maintenanceTeaserText": "Periodic maintenance plans for your equipment, POS systems, and cameras, with fast technical support.",
+    "viewPlans": "View Maintenance Plans",
+    "whyUsTitle": "Why Madar Technology?",
+    "whyUs1Title": "Genuine, Reliable Products",
+    "whyUs1Text": "New and imported equipment with guaranteed quality and competitive prices",
+    "whyUs2Title": "Maintenance & Support Contracts",
+    "whyUs2Text": "A dedicated technical team keeping your equipment and systems running",
+    "whyUs3Title": "Easy, Fast Contact",
+    "whyUs3Text": "Order or ask questions directly via WhatsApp or a phone call"
+  },
+  "Products": {
+    "title": "Products",
+    "allCategories": "All Categories",
+    "condition": "Condition",
+    "allConditions": "All Conditions",
+    "new": "New",
+    "imported": "Imported",
+    "contactForPrice": "Contact for price",
+    "orderWhatsapp": "Order via WhatsApp",
+    "callUs": "Call Us",
+    "viewOnFacebook": "View on Facebook",
+    "noProducts": "No products in this category yet",
+    "relatedProducts": "Related Products",
+    "featured": "Featured",
+    "viewDetails": "View Details",
+    "backToProducts": "Back to Products"
+  },
+  "Maintenance": {
+    "title": "Maintenance & Contracts",
+    "subtitle": "Periodic maintenance plans sized for your business, with a technical team ready to respond quickly.",
+    "requestPlan": "Request This Plan",
+    "perMonth": "/ month",
+    "featuresTitle": "Included"
+  },
+  "About": {
+    "title": "About Us",
+    "text1": "Madar Technology is a company specialized in supplying computers, printers, POS systems, and surveillance cameras, along with maintenance services and periodic maintenance contracts for businesses and stores.",
+    "text2": "Our goal is to provide reliable tech solutions at fair prices, backed by fast technical support that keeps your business running without interruption.",
+    "text3": "We work with all kinds of businesses, from small shops to large companies, offering new and imported equipment to fit every budget."
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "subtitle": "Have a question or request? Send us a message or reach out directly",
+    "name": "Name",
+    "phone": "Phone Number",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Your message has been sent — we'll be in touch soon",
+    "error": "Something went wrong, please try again",
+    "ourInfo": "Contact Information",
+    "address": "Address",
+    "callUsLabel": "Call Us",
+    "whatsappLabel": "WhatsApp",
+    "emailLabel": "Email"
+  },
+  "Footer": {
+    "rights": "All rights reserved",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "tagline": "Smart Tech Solutions for Your Business"
+  },
+  "Common": {
+    "egp": "EGP"
+  }
+}
