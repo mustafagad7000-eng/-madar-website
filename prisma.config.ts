@@ -4,17 +4,27 @@
 import "dotenv/config";
 import { defineConfig } from "prisma/config";
 
-// Deliberately no `datasource.url` here (unlike Prisma's default
-// scaffold) — that field uses a strict env() helper that throws at
-// config-load time if DATABASE_URL is unset, which broke `prisma
-// generate` during `npm install` on Vercel (build-time env vars
-// aren't guaranteed at that early step). schema.prisma's own
-// `url = env("DATABASE_URL")` already resolves this lazily, only
-// when a command actually needs to connect.
+// Uses plain `process.env.DATABASE_URL` here instead of Prisma's
+// `env()` helper (unlike Prisma's default scaffold) — `env()` throws
+// immediately at config-load time if the variable isn't set yet,
+// which broke `prisma generate` during `npm install` on Vercel
+// (build-time env vars aren't guaranteed at that early step).
+// schema.prisma's own `url = env("DATABASE_URL")` already resolves
+// this lazily and correctly, only when a command actually needs to
+// connect — this field just needs to satisfy TypeScript.
 export default defineConfig({
   schema: "prisma/schema.prisma",
   migrations: {
     path: "prisma/migrations",
   },
   engine: "classic",
+  datasource: {
+    // Non-null assertion is intentional: this only needs to satisfy
+    // TypeScript's `string` type. At runtime it may genuinely be
+    // undefined during `prisma generate` (no DB connection needed),
+    // and that's fine — schema.prisma's own env("DATABASE_URL")
+    // reference is what actually validates this when a command
+    // needs to connect.
+    url: process.env.DATABASE_URL!,
+  },
 });
