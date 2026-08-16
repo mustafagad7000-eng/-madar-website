@@ -14,6 +14,15 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/*": ["src/generated/prisma/**/*"],
   },
+  // Vercel restores .next/cache/turbopack between deployments by
+  // default (new in 16.3), which caused it to keep reusing a stale
+  // trace computed before outputFileTracingIncludes existed — the
+  // Prisma engine kept getting dropped from the deployed bundle even
+  // after adding that config. Disabling this trades a bit of build
+  // speed for builds that actually reflect the current config.
+  experimental: {
+    turbopackFileSystemCacheForBuild: false,
+  },
 };
 
 export default withNextIntl(nextConfig);
